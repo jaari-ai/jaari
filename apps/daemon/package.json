@@ -20,7 +20,7 @@
     "start": "node dist/main.js"
   },
   "dependencies": {
-    "@earendil-works/pi-ai": "1.5.2",
+    "@earendil-works/pi-ai": "1.6.0",
     "@jaari/channels": "workspace:*",
     "@jaari/core": "workspace:*",
     "@jaari/http": "workspace:*",
