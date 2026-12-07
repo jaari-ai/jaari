@@ -25,13 +25,13 @@
     "typebox": "1.4.7"
   },
   "peerDependencies": {
-    "vitest": "5.1.0"
+    "vitest": "5.1.2"
   },
   "peerDependenciesMeta": {
     "vitest": { "optional": true }
   },
   "devDependencies": {
-    "vitest": "5.1.0"
+    "vitest": "5.1.2"
   },
   "jaari": {
     "id": "cli",
