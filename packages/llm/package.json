@@ -16,9 +16,9 @@
     "build": "tsc -p tsconfig.json"
   },
   "dependencies": {
-    "@earendil-works/pi-ai": "1.5.2",
+    "@earendil-works/pi-ai": "1.8.0",
     "@jaari/http": "workspace:*",
     "@jaari/secrets": "workspace:*",
-    "typebox": "1.4.7"
+    "typebox": "1.4.8"
   }
 }
